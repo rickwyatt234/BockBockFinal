@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f1c4969782fffa4f9cb90e76652e222, type: 3}
+  m_Name: MafiaShakedown
+  m_EditorClassIdentifier: 
+  eventName: MafiaShakedown
+  eventID: 101
+  alertSeverity: 1
+  tooltipText: Mafia Shakedown!
+  eventDescription: 'A squad of chicken mafia goons approach you. You don''t recognize
+    them from previous beatings, but they do sport the mafia attire: Black overalls
+    and a bowler hat. One goon is carrying a steel barrel lined with black spikes
+    all around the inside of it. You don''t want to know what that''s for. They intend
+    to squeeze you out of your hard earned money, just for fun.'
+  eventImage: {fileID: 0}
+  responses:
+  - responseText: Try to pay them to get off your back. ($250)
+    consequences:
+    - {fileID: 0}
+  - responseText: Refuse.
+    consequences: []
+  - responseText: Refuse.
+    consequences: []
+  hasCameraFocus: 0
+  isSticky: 1

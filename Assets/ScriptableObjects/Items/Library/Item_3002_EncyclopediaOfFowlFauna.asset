@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0af72418324cf0a4d9eea9428ff49cb6, type: 3}
+  m_Name: Item_3002_EncyclopediaOfFowlFauna
+  m_EditorClassIdentifier: 
+  id: 3002
+  displayName: Encyclopedia of Fowl Fauna
+  description: Contains countless fun facts regarding birds and bird-adjacent creatures,
+    like turtles!
+  icon: {fileID: 0}
+  cost: 12
+  fullnessDelta: -0.05
+  healthDelta: 0.05
+  stressDelta: -0.05
+  entropyDelta: 0
+  tags:
+  - library

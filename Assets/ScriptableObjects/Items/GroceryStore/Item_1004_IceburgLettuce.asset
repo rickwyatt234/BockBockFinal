@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0af72418324cf0a4d9eea9428ff49cb6, type: 3}
+  m_Name: Item_1004_IceburgLettuce
+  m_EditorClassIdentifier: 
+  id: 1004
+  displayName: Iceburg Lettuce
+  description: A leafy vegetable eaten by people that are on a diet. Won't provide
+    a lot of sustenance, but helps in some sort of biological process I imagine.
+  icon: {fileID: 0}
+  cost: 6
+  fullnessDelta: 0.04
+  healthDelta: 0
+  stressDelta: 0
+  entropyDelta: 0
+  tags:
+  - grocery

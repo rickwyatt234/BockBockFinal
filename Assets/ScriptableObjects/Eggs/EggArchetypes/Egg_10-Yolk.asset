@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b46eb3f9860c78468087a17f5180ef5, type: 3}
+  m_Name: Egg_10-Yolk
+  m_EditorClassIdentifier: 
+  id: 10Yolk
+  displayName: 10-Yolked Egg
+  description: A biological, statistical, and perhaps ethical anomaly. 10-yolked
+    eggs are perhaps one of the rarest and valuable eggs to ever be laid. Recorded
+    history has never found an egg with more yolks in it.
+  baseWorth: 90
+  icon: {fileID: 0}
+  tags: []
